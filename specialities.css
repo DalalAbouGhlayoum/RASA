@@ -1,0 +1,732 @@
+/* SPECIALTIES HERO */
+
+.specialties-hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url("enjoying.png") center 52% / cover no-repeat;
+    color: var(--cream);
+}
+
+.specialties-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+            rgba(35, 16, 20, .88),
+            rgba(53, 29, 32, .70) 48%,
+            rgba(53, 29, 32, .20));
+}
+
+.specialties-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 950px;
+    padding: 155px 7% 125px;
+}
+
+.specialties-hero-content>.section-label {
+    margin-bottom: 35px;
+}
+
+.specialties-hero h1 {
+    max-width: 850px;
+    font-family: var(--heading-font);
+    font-size: clamp(58px, 8vw, 105px);
+    font-weight: 500;
+    line-height: .99;
+    letter-spacing: -3px;
+    margin-bottom: 35px;
+}
+
+.specialties-hero h1 span {
+    display: block;
+    color: var(--orange);
+    font-weight: 300;
+    font-style: italic;
+}
+
+.specialties-hero-content>p {
+    max-width: 560px;
+    font-size: 19px;
+    line-height: 1.9;
+    font-weight: 300;
+    color: rgba(255, 255, 255, .88);
+    margin-bottom: 40px;
+}
+
+.specialties-hero-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    min-height: 57px;
+    padding: 0 28px;
+    background: var(--orange);
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: .3s ease;
+}
+
+.specialties-hero-link:hover {
+    background: var(--burgundy);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+.specialties-hero-link span {
+    font-size: 18px;
+}
+
+.specialties-hero-side {
+    position: absolute;
+    right: 30px;
+    top: 45%;
+    writing-mode: vertical-rl;
+    color: rgba(245, 232, 213, .7);
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+
+/* INTRODUCTION */
+
+.specialties-intro {
+  display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 9%;
+    padding: 120px 9%;
+    background: var(--cream);}
+
+.specialties-intro-heading h2,
+.specialties-feature-content h2,
+.specialties-tradition-content h2 {
+    font-family: var(--heading-font);
+    color: var(--burgundy);
+    font-size: clamp(42px, 5vw, 66px);
+    line-height: 1.08;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+}
+
+.specialties-intro-heading h2 span,
+.specialties-feature-content h2 span,
+.specialties-tradition-content h2 span {
+    color: var(--orange);
+    font-style: italic;
+    font-weight: 300;
+}
+
+.specialties-intro-copy p,
+.specialties-feature-content p,
+.specialties-tradition-content p {
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.95;
+    margin-bottom: 20px;
+}
+
+.editorial-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--burgundy);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--orange);
+    transition: .3s ease;
+}
+
+.editorial-link span {
+    color: var(--orange);
+    font-size: 16px;
+}
+
+.editorial-link:hover {
+    color: var(--orange);
+    gap: 22px;
+}
+
+
+/* FEATURED IMAGE */
+
+.specialties-feature {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 8%;
+    padding: 110px 9%;
+    background: var(--white);
+}
+
+.specialties-feature-image {
+    position: relative;
+    min-width: 0;
+}
+
+.specialties-feature-image>img {
+    width: 100%;
+    height: 570px;
+    object-fit: cover;
+}
+
+.specialties-image-note {
+    position: absolute;
+    right: -25px;
+    bottom: -25px;
+    background: var(--burgundy);
+    color: var(--cream);
+    padding: 25px 35px;
+    text-align: center;
+    border: 1px solid rgba(214, 160, 68, .5);
+    z-index: 2;
+}
+
+.specialties-image-note span {
+    font-family: var(--heading-font);
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.specialties-image-note p {
+    color: var(--cream);
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+.specialties-feature-content h2 {
+    margin-bottom: 28px;
+}
+
+.specialties-feature-content p {
+    margin-bottom: 20px;
+}
+
+
+/* SIGNATURE DISHES */
+
+.specialties-signature {
+    background: var(--cream);
+}
+
+.specialties-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 50px;
+    margin-bottom: 55px;
+}
+
+.specialties-section-heading>div {
+    max-width: 600px;
+}
+
+.specialties-section-heading h2 {
+    color: var(--burgundy);
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+}
+
+.specialties-section-heading h2 span {
+    color: var(--orange);
+    font-style: italic;
+    font-weight: 300;
+}
+
+.specialties-section-heading>p {
+    max-width: 390px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.9;
+    font-weight: 400;
+    letter-spacing: .3px;
+    padding-left: 22px;
+    border-left: 2px solid var(--orange);
+    position: relative;
+    margin-bottom: 8px;
+}
+
+.specialties-dishes {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 55px 35px;
+    align-items: start;
+}
+
+.specialty-dish {
+    min-width: 0;
+    overflow: hidden;
+}
+
+.specialty-dish-large {
+    grid-row: span 2;
+}
+
+.specialty-dish-image {
+    position: relative;
+    overflow: hidden;
+    background: var(--white);
+}
+
+.specialty-dish-image img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.specialty-dish-large .specialty-dish-image img {
+    height: 600px;
+}
+
+.specialty-dish:hover img {
+    transform: scale(1.05);
+}
+
+.specialty-dish-image>span {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: var(--orange);
+    color: var(--dark);
+    font-family: var(--heading-font);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.specialty-dish-info {
+    padding: 22px 0 10px;
+}
+
+.specialty-dish-info>span {
+    display: block;
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.specialty-dish-info h3 {
+    font-family: var(--heading-font);
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--burgundy);
+    margin-bottom: 8px;
+}
+
+.specialty-dish-info p {
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+
+/* TRADITION */
+
+.specialties-tradition {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 600px;
+    background: var(--burgundy);
+}
+
+.specialties-tradition-content {
+    padding: 100px 13%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.specialties-tradition-content h2 {
+    color: var(--cream);
+    margin-bottom: 28px;
+}
+
+.specialties-tradition-content h2 span {
+    color: var(--orange);
+}
+
+.specialties-tradition-content p {
+    color: rgba(255, 255, 255, .85);
+    max-width: 480px;
+    margin-bottom: 35px;
+}
+
+.specialties-tradition-image {
+    min-height: 600px;
+    overflow: hidden;
+}
+
+.specialties-tradition-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 600px;
+    object-fit: cover;
+}
+
+.specialties-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    padding: 0 28px;
+    background: var(--orange);
+    border: 1px solid var(--orange);
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: .3s ease;
+}
+
+.specialties-button:hover {
+    background: var(--cream);
+    border-color: var(--cream);
+    color: var(--burgundy);
+    transform: translateY(-3px);
+}
+
+
+/* MORE SPECIALTIES */
+
+.specialties-more {
+    background: var(--white);
+}
+
+.specialties-list {
+    border-top: 1px solid rgba(121, 27, 54, .22);
+}
+
+.specialties-list-item {
+    display: grid;
+    grid-template-columns: 230px 1fr 50px;
+    gap: 40px;
+    align-items: center;
+    padding: 28px 10px;
+    border-bottom: 1px solid rgba(121, 27, 54, .22);
+    transition: .3s ease;
+}
+
+.specialties-list-item:hover {
+    padding-left: 25px;
+    background: rgba(245, 232, 213, .45);
+}
+
+.specialties-list-item>img {
+    width: 230px;
+    height: 165px;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.specialties-list-item:hover>img {
+    transform: scale(.97);
+}
+
+.specialties-list-info>span {
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.specialties-list-info h3 {
+    color: var(--burgundy);
+    font-family: var(--heading-font);
+    font-size: 30px;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.specialties-list-info p {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.specialties-list-arrow {
+    color: var(--burgundy);
+    font-size: 25px;
+    transition: .3s ease;
+}
+
+.specialties-list-item:hover .specialties-list-arrow {
+    color: var(--orange);
+    transform: translate(5px, -5px);
+}
+
+
+/* CLOSING */
+
+.specialties-closing {
+    position: relative;
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: url("interior.png") center / cover no-repeat;
+    color: var(--cream);
+}
+
+.specialties-closing-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(53, 29, 32, .88);
+}
+
+.specialties-closing-content {
+    position: relative;
+    z-index: 1;
+    max-width: 780px;
+    padding: 95px 25px;
+}
+
+.specialties-closing-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 5.5vw, 70px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.specialties-closing-content h2 span {
+    color: var(--orange);
+    font-style: italic;
+    font-weight: 300;
+}
+
+.specialties-closing-content>p {
+    color: rgba(245, 232, 213, .85);
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .specialties-hero {
+        min-height: 82vh;
+    }
+
+    .specialties-hero-content {
+        padding: 150px 6% 100px;
+    }
+
+    .specialties-intro,
+    .specialties-feature {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 85px 7%;
+    }
+
+    .specialties-feature-image>img {
+        height: 450px;
+    }
+
+    .specialties-section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .specialties-tradition {
+        grid-template-columns: 1fr;
+    }
+
+    .specialties-tradition-content {
+        padding: 85px 9%;
+    }
+
+    .specialties-tradition-image,
+    .specialties-tradition-image img {
+        min-height: 450px;
+        height: 450px;
+    }
+
+    .specialties-list-item {
+        grid-template-columns: 190px 1fr 40px;
+        gap: 25px;
+    }
+
+    .specialties-list-item>img {
+        width: 190px;
+        height: 145px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .specialties-hero {
+        min-height: 82vh;
+        background-position: 58% center;
+    }
+
+    .specialties-hero-overlay {
+        background: rgba(53, 29, 32, .74);
+    }
+
+    .specialties-hero-content {
+        padding: 140px 6% 95px;
+    }
+
+    .specialties-hero h1 {
+        font-size: clamp(46px, 12vw, 62px);
+        letter-spacing: -1.5px;
+    }
+
+    .specialties-hero-content>p {
+        font-size: 14px;
+    }
+
+    .specialties-hero-side {
+        display: none;
+    }
+
+    .specialties-intro,
+    .specialties-feature {
+        padding: 75px 6%;
+    }
+
+    .specialties-intro-heading h2,
+    .specialties-feature-content h2,
+    .specialties-tradition-content h2,
+    .specialties-section-heading h2 {
+        font-size: 43px;
+    }
+
+    .specialties-intro-copy p,
+    .specialties-feature-content p,
+    .specialties-tradition-content p,
+    .specialties-section-heading>p {
+        font-size: 14px;
+    }
+
+    .specialties-feature-image>img {
+        height: 330px;
+    }
+
+    .specialties-image-note {
+        right: -5px;
+        bottom: -20px;
+        padding: 18px 23px;
+    }
+
+    .specialties-image-note span {
+        font-size: 25px;
+    }
+
+    .specialties-image-note p {
+        font-size: 10px;
+    }
+
+    .specialties-signature,
+    .specialties-more {
+        padding: 75px 6%;
+    }
+
+    .specialties-section-heading {
+        margin-bottom: 40px;
+    }
+
+    .specialties-dishes {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .specialty-dish-large {
+        grid-row: auto;
+    }
+
+    .specialty-dish-large .specialty-dish-image img,
+    .specialty-dish-image img {
+        height: 340px;
+    }
+
+    .specialty-dish-info h3 {
+        font-size: 24px;
+    }
+
+    .specialty-dish-info p {
+        font-size: 14px;
+    }
+
+    .specialties-tradition-content {
+        padding: 75px 6%;
+    }
+
+    .specialties-tradition-image,
+    .specialties-tradition-image img {
+        min-height: 350px;
+        height: 350px;
+    }
+
+    .specialties-list-item {
+        grid-template-columns: 110px 1fr;
+        gap: 18px;
+        padding: 22px 0;
+    }
+
+    .specialties-list-item>img {
+        width: 110px;
+        height: 125px;
+    }
+
+    .specialties-list-info>span {
+        font-size: 10px;
+    }
+
+    .specialties-list-info h3 {
+        font-size: 21px;
+        margin: 8px 0;
+    }
+
+    .specialties-list-info p {
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    .specialties-list-arrow {
+        display: none;
+    }
+
+    .specialties-closing {
+        min-height: 440px;
+    }
+
+    .specialties-closing-content {
+        padding: 75px 6%;
+    }
+
+    .specialties-closing-content h2 {
+        font-size: 43px;
+    }
+
+    .specialties-closing-content>p {
+        font-size: 14px;
+    }
+
+}

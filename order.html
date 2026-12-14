@@ -1,0 +1,709 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order authentic Sri Lankan favourites and RASA signature dishes online.">
+    <title>Order Online | RASA Sri Lankan Cuisine</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order.css">
+
+    <script src="script.js" defer></script>
+    <script src="order.js" defer></script>
+</head>
+
+<body id="home">
+
+    <!-- HEADER -->
+
+    <header class="header" id="header">
+
+        <a href="index.html" class="logo">
+            <img src="logo no bg.png" alt="RASA Sri Lankan Cuisine">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="about.html" class="nav-link">OUR STORY</a>
+            <a href="menu.html" class="nav-link">MENU</a>
+            <a href="specialities.html" class="nav-link">SPECIALTIES</a>
+            <a href="restaurant.html" class="nav-link">OUR RESTAURANT</a>
+            <a href="contact.html" class="nav-link">CONTACT</a>
+        </nav>
+
+        <a href="booking.html" class="header-reserve">RESERVE</a>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="order-hero">
+
+            <div class="order-hero-overlay"></div>
+
+            <div class="order-hero-content">
+
+                <span class="order-eyebrow">
+                    THE TASTE OF RASA · WHEREVER YOU ARE
+                </span>
+
+                <h1>
+                    A little taste
+                    <span>of RASA.</span>
+                </h1>
+
+                <p>
+                    Bring the richness of Sri Lankan cuisine to your table.
+                    Explore our favourites, choose your dishes and enjoy
+                    the RASA experience at home.
+                </p>
+
+                <a href="#order-menu" class="order-hero-link">
+                    EXPLORE THE MENU <span>↓</span>
+                </a>
+
+            </div>
+
+            <span class="order-hero-number">RASA · 04</span>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="order-intro">
+
+            <span class="section-label">01 — MADE TO BE SAVOURED</span>
+
+            <h2>
+                Your favourites,
+                <span>your table.</span>
+            </h2>
+
+            <p>
+                From island classics to RASA signature creations,
+                discover dishes prepared with care, inspired by tradition
+                and made to be shared.
+            </p>
+
+            <div class="order-intro-line">
+                <span></span>
+                AUTHENTIC FLAVOURS · THOUGHTFULLY PREPARED
+                <span></span>
+            </div>
+
+        </section>
+
+
+        <!-- ORDER MENU -->
+
+        <section class="order-menu section-padding" id="order-menu">
+
+            <div class="order-section-heading">
+
+                <div>
+                    <span class="section-label">02 — THE RASA COLLECTION</span>
+
+                    <h2>
+                        Choose your
+                        <span>favourites.</span>
+                    </h2>
+                </div>
+
+                <a href="#your-order" class="editorial-link">
+                    VIEW YOUR ORDER <span>↓</span>
+                </a>
+
+            </div>
+
+
+            <!-- FILTER BUTTONS -->
+
+            <div class="order-filters">
+
+                <button class="order-filter active" data-filter="all">
+                    ALL DISHES
+                </button>
+
+                <button class="order-filter" data-filter="signature">
+                    SIGNATURES
+                </button>
+
+                <button class="order-filter" data-filter="traditional">
+                    TRADITIONAL
+                </button>
+
+                <button class="order-filter" data-filter="seafood">
+                    SEAFOOD
+                </button>
+
+                <button class="order-filter" data-filter="dessert">
+                    DESSERTS
+                </button>
+
+                <button class="order-filter" data-filter="drinks">
+                    DRINKS
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+
+            <div class="order-grid">
+
+                <article class="order-card" data-category="signature">
+
+                    <div class="order-card-image">
+                        <img src="sigdish.png" alt="RASA signature rice and curry" loading="lazy">
+                        <span class="order-card-tag">RASA SIGNATURE</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">01 / THE RASA COLLECTION</span>
+
+                        <h3>RASA Signature Rice &amp; Curry</h3>
+
+                        <p>
+                            Fragrant Sri Lankan rice served with rich curries,
+                            seasonal vegetables, sambols and crispy papadum.
+                        </p>
+
+                        <button class="add-order-btn" data-name="RASA Signature Rice & Curry">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="signature seafood">
+
+                    <div class="order-card-image">
+                        <img src="special.png" alt="RASA chef's special creation" loading="lazy">
+                        <span class="order-card-tag">CHEF'S CREATION</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">02 / THE RASA COLLECTION</span>
+
+                        <h3>RASA Special Creation</h3>
+
+                        <p>
+                            An exclusive kitchen creation combining fresh
+                            ingredients and distinctive island spices.
+                        </p>
+
+                        <button class="add-order-btn" data-name="RASA Special Creation">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="traditional">
+
+                    <div class="order-card-image">
+                        <img src="kottu.png" alt="Sri Lankan kottu roti" loading="lazy">
+                        <span class="order-card-tag">ISLAND FAVOURITE</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">03 / STREET FOOD CLASSIC</span>
+
+                        <h3>Sri Lankan Kottu Roti</h3>
+
+                        <p>
+                            Chopped godamba roti stir-fried with vegetables,
+                            egg and aromatic spices.
+                        </p>
+
+                        <button class="add-order-btn" data-name="Sri Lankan Kottu Roti">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="traditional">
+
+                    <div class="order-card-image">
+                        <img src="egg-hoppers.jpg" alt="Sri Lankan egg hoppers" loading="lazy">
+                        <span class="order-card-tag">TRADITIONAL FAVOURITE</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">04 / ISLAND CLASSIC</span>
+
+                        <h3>Egg Hoppers</h3>
+
+                        <p>
+                            Delicate bowl-shaped pancakes with a soft centre,
+                            crisp edges and a perfectly cooked egg.
+                        </p>
+
+                        <button class="add-order-btn" data-name="Egg Hoppers">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="traditional">
+
+                    <div class="order-card-image">
+                        <img src="string-hoppers.jpg" alt="Sri Lankan string hoppers" loading="lazy">
+                        <span class="order-card-tag">LOCAL FAVOURITE</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">05 / TRADITIONAL TABLE</span>
+
+                        <h3>String Hoppers</h3>
+
+                        <p>
+                            Delicate steamed rice-flour noodles, traditionally
+                            enjoyed with rich curries and sambols.
+                        </p>
+
+                        <button class="add-order-btn" data-name="String Hoppers">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="traditional">
+
+                    <div class="order-card-image">
+                        <img src="lamprais.jpg" alt="Sri Lankan lamprais" loading="lazy">
+                        <span class="order-card-tag">HERITAGE DISH</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">06 / SRI LANKAN HERITAGE</span>
+
+                        <h3>Sri Lankan Lamprais</h3>
+
+                        <p>
+                            A traditional rice-based meal inspired by
+                            Sri Lanka's rich culinary heritage.
+                        </p>
+
+                        <button class="add-order-btn" data-name="Sri Lankan Lamprais">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="seafood">
+
+                    <div class="order-card-image">
+                        <img src="sri-lankan-crab-curry.jpg" alt="Sri Lankan crab curry" loading="lazy">
+                        <span class="order-card-tag">SEAFOOD SELECTION</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">07 / FROM THE COAST</span>
+
+                        <h3>Sri Lankan Crab Curry</h3>
+
+                        <p>
+                            A rich and aromatic curry celebrating the bold
+                            flavours of Sri Lankan coastal cooking.
+                        </p>
+
+                        <button class="add-order-btn" data-name="Sri Lankan Crab Curry">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="seafood">
+
+                    <div class="order-card-image">
+                        <img src="jaffna-fish-curry.jpg" alt="Jaffna fish curry" loading="lazy">
+                        <span class="order-card-tag">ISLAND SPECIALITY</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">08 / COASTAL FLAVOURS</span>
+
+                        <h3>Jaffna Fish Curry</h3>
+
+                        <p>
+                            A deeply flavoured fish curry inspired by
+                            the distinctive spices of northern Sri Lanka.
+                        </p>
+
+                        <button class="add-order-btn" data-name="Jaffna Fish Curry">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="seafood">
+
+                    <div class="order-card-image">
+                        <img src="devilled-prawns.jpg" alt="Sri Lankan devilled prawns" loading="lazy">
+                        <span class="order-card-tag">CHEF'S FAVOURITE</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">09 / SEAFOOD COLLECTION</span>
+
+                        <h3>Devilled Prawns</h3>
+
+                        <p>
+                            Succulent prawns prepared with a bold,
+                            flavourful Sri Lankan-inspired seasoning.
+                        </p>
+
+                        <button class="add-order-btn" data-name="Devilled Prawns">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="dessert">
+
+                    <div class="order-card-image">
+                        <img src="wattalappam.jpg" alt="Sri Lankan wattalappam dessert" loading="lazy">
+                        <span class="order-card-tag">SWEET TRADITION</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">10 / SOMETHING SWEET</span>
+
+                        <h3>Wattalappam</h3>
+
+                        <p>
+                            A traditional Sri Lankan dessert with a
+                            delicate texture and warm aromatic flavours.
+                        </p>
+
+                        <button class="add-order-btn" data-name="Wattalappam">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="dessert">
+
+                    <div class="order-card-image">
+                        <img src="curd-treacle.jpg" alt="Sri Lankan curd and treacle" loading="lazy">
+                        <span class="order-card-tag">ISLAND CLASSIC</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">11 / SWEET ENDING</span>
+
+                        <h3>Curd &amp; Treacle</h3>
+
+                        <p>
+                            Creamy traditional buffalo curd paired with
+                            rich, sweet kithul treacle.
+                        </p>
+
+                        <button class="add-order-btn" data-name="Curd & Treacle">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="order-card" data-category="drinks">
+
+                    <div class="order-card-image">
+                        <img src="king-coconut.jpg" alt="Fresh king coconut drink" loading="lazy">
+                        <span class="order-card-tag">ISLAND REFRESHMENT</span>
+                    </div>
+
+                    <div class="order-card-content">
+
+                        <span class="order-card-number">12 / FROM THE ISLAND</span>
+
+                        <h3>King Coconut</h3>
+
+                        <p>
+                            A naturally refreshing island favourite,
+                            enjoyed for its delicate sweetness.
+                        </p>
+
+                        <button class="add-order-btn" data-name="King Coconut">
+                            ADD TO ORDER <span>+</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ORDER SUMMARY -->
+
+        <section class="your-order section-padding" id="your-order">
+
+            <div class="your-order-heading">
+
+                <span class="section-label">03 — YOUR RASA SELECTION</span>
+
+                <h2>
+                    Your order,
+                    <span>your way.</span>
+                </h2>
+
+                <p>
+                    Review your selection and adjust the quantities
+                    before sending your order request.
+                </p>
+
+            </div>
+
+
+            <div class="order-summary">
+
+                <div class="order-summary-top">
+                    <div>
+                        <span class="summary-label">YOUR SELECTION</span>
+                        <h3>Order summary</h3>
+                    </div>
+
+                    <span class="cart-count" id="cartCount">0 ITEMS</span>
+                </div>
+
+
+                <div class="empty-cart" id="emptyCart">
+                    <span class="empty-cart-icon">＋</span>
+                    <h4>Your order is waiting.</h4>
+                    <p>Add your favourite dishes to begin.</p>
+                    <a href="#order-menu" class="editorial-link">
+                        EXPLORE DISHES <span>↑</span>
+                    </a>
+                </div>
+
+
+                <div class="cart-items" id="cartItems"></div>
+
+
+                <div class="order-summary-bottom">
+
+                    <p>
+                        Prices and availability will be confirmed by
+                        the RASA team when your order is reviewed.
+                    </p>
+
+                    <button class="clear-order" id="clearOrder" type="button">
+                        CLEAR ORDER
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CUSTOMER DETAILS -->
+
+            <form class="order-form" id="orderForm">
+
+                <div class="order-form-heading">
+                    <span class="section-label">04 — DELIVERY DETAILS</span>
+                    <h3>Where should we bring it?</h3>
+                </div>
+
+                <div class="order-form-grid">
+
+                    <div class="form-field">
+                        <label for="customerName">FULL NAME</label>
+                        <input type="text" id="customerName" name="customerName"
+                            placeholder="Your name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="customerPhone">PHONE NUMBER</label>
+                        <input type="tel" id="customerPhone" name="customerPhone"
+                            placeholder="Your phone number" required>
+                    </div>
+
+                    <div class="form-field full-field">
+                        <label for="customerAddress">DELIVERY ADDRESS</label>
+                        <input type="text" id="customerAddress" name="customerAddress"
+                            placeholder="Street, building and area" required>
+                    </div>
+
+                    <div class="form-field full-field">
+                        <label for="customerNotes">SPECIAL REQUESTS (OPTIONAL)</label>
+                        <textarea id="customerNotes" name="customerNotes"
+                            rows="4" placeholder="Any instructions for your order?"></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-order" id="submitOrder">
+                    SEND ORDER REQUEST <span>↗</span>
+                </button>
+
+                <p class="order-form-note" id="orderMessage" aria-live="polite">
+                    Your order request will be prepared for confirmation.
+                </p>
+
+            </form>
+
+        </section>
+
+
+        <!-- FINAL MESSAGE -->
+
+
+<!-- FINAL MESSAGE -->
+
+<section class="order-closing">
+
+    <div class="order-closing-overlay"></div>
+
+    <div class="order-closing-content">
+
+        <span class="section-label">THE RASA EXPERIENCE</span>
+
+        <h2>
+            A place to gather.
+            <span>A moment to savour.</span>
+        </h2>
+
+        <p>
+            Discover the richness of Sri Lankan cuisine,
+            where authentic flavours and thoughtful details
+            come together around every table.
+        </p>
+
+        <a href="menu.html" class="order-closing-link">
+            EXPLORE OUR MENU <span>↗</span>
+        </a>
+
+    </div>
+
+</section>
+    </main>
+
+
+    <!-- SAME FOOTER AS HOMEPAGE -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <img src="logo no bg.png" alt="RASA Sri Lankan Cuisine">
+
+                <p>
+                    Authentic Sri Lankan cuisine.
+                    Modern dining. Unforgettable experiences.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>EXPLORE</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="specialities.html">Specialties</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>EXPERIENCE</h3>
+
+                <a href="restaurant.html">Our Restaurant</a>
+                <a href="booking.html">Reservations</a>
+                <a href="order.html">Order Online</a>
+                <a href="delivery.html">Delivery &amp; Offers</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>CONNECT</h3>
+
+                <a href="contact.html">Contact Us</a>
+                <a href="team.html">Meet Our Team</a>
+                <a href="reviews.html">Reviews</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="year"></span> RASA SRI LANKAN CUISINE.
+                ALL RIGHTS RESERVED.
+            </p>
+
+            <a href="#home">BACK TO TOP ↑</a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

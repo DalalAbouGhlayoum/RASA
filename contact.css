@@ -1,0 +1,680 @@
+/* =====================================
+   RASA CONTACT PAGE
+   Uses the shared header from style.css
+===================================== */
+
+
+/* CONTACT HERO */
+
+.contact-hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url("ext.jpeg") center 48% / cover no-repeat;
+    color: var(--cream);
+}
+
+.contact-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(35, 16, 20, 0.88) 0%,
+        rgba(53, 29, 32, 0.70) 55%,
+        rgba(53, 29, 32, 0.25) 100%
+    );
+}
+
+.contact-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 170px 9% 130px;
+    animation: reveal 1.2s ease both;
+}
+
+.contact-label {
+    display: block;
+    color: var(--orange);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.contact-hero-content h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(55px, 7vw, 90px);
+    font-weight: 500;
+    line-height: 1.02;
+    letter-spacing: -2px;
+    margin-bottom: 30px;
+}
+
+.contact-hero-content h1 span {
+    display: block;
+    color: var(--orange);
+    font-weight: 300;
+    font-style: italic;
+}
+
+.contact-hero-content p {
+    max-width: 570px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 17px;
+    line-height: 2;
+    font-weight: 300;
+    margin-bottom: 35px;
+}
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 57px;
+    padding: 0 30px;
+    background: var(--orange);
+    color: var(--dark);
+    border: 1px solid var(--orange);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: 0.35s ease;
+}
+
+.contact-btn:hover {
+    background: var(--burgundy);
+    border-color: var(--burgundy);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+.contact-hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 9%;
+    right: 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2;
+}
+
+.contact-hero-bottom span,
+.contact-hero-bottom a {
+    color: var(--cream);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.contact-hero-bottom a:hover {
+    color: var(--orange);
+}
+
+
+/* INTRODUCTION */
+
+.contact-intro {
+    background: var(--cream);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.contact-intro-text {
+    max-width: 850px;
+}
+
+.contact-intro-text h2,
+.contact-section-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    color: var(--burgundy);
+    margin-bottom: 30px;
+}
+
+.contact-intro-text h2 span,
+.contact-section-heading h2 span {
+    color: var(--orange);
+    font-weight: 300;
+    font-style: italic;
+}
+
+.contact-intro-text p {
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+
+/* CONTACT DETAILS */
+
+.contact-details {
+    background: var(--white);
+}
+
+.contact-section-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.contact-details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    min-height: 310px;
+    padding: 40px 30px;
+    text-align: center;
+    background: var(--cream);
+    border-bottom: 3px solid var(--orange);
+    transition: 0.35s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(53, 29, 32, 0.10);
+}
+
+.contact-icon {
+    color: var(--orange);
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.contact-card > span {
+    display: block;
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.contact-card h3 {
+    color: var(--burgundy);
+    font-family: var(--heading-font);
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.contact-card a {
+    display: inline-block;
+    color: var(--burgundy);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid var(--orange);
+    padding-bottom: 5px;
+    transition: 0.3s ease;
+}
+
+.contact-card a:hover {
+    color: var(--orange);
+}
+
+
+/* RESERVATION SECTION */
+
+.reservation-section {
+    background: var(--cream);
+}
+
+.reservation-container {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 80px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.reservation-image {
+    position: relative;
+    min-width: 0;
+}
+
+.reservation-image img {
+    width: 100%;
+    height: 750px;
+    object-fit: cover;
+}
+
+.reservation-image-caption {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    background: var(--burgundy);
+    color: var(--cream);
+    padding: 25px 35px;
+    text-align: center;
+    border: 1px solid rgba(214, 160, 68, 0.5);
+}
+
+.reservation-image-caption span {
+    font-family: var(--heading-font);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.reservation-image-caption p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+.reservation-form-area {
+    min-width: 0;
+}
+
+.reservation-form-area h2 {
+    color: var(--burgundy);
+    font-family: var(--heading-font);
+    font-size: clamp(40px, 4.5vw, 58px);
+    font-weight: 500;
+    line-height: 1.08;
+    margin-bottom: 22px;
+}
+
+.reservation-form-area h2 span {
+    display: block;
+    color: var(--orange);
+    font-weight: 300;
+    font-style: italic;
+}
+
+.reservation-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    color: var(--burgundy);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 15px 14px;
+    background: var(--white);
+    color: var(--dark);
+    border: 1px solid rgba(121, 27, 54, 0.2);
+    border-radius: 0;
+    outline: none;
+    font-family: var(--body-font);
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.form-group input,
+.form-group select {
+    min-height: 52px;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 2px rgba(214, 160, 68, 0.12);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #a49a98;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group input[type="date"],
+.form-group input[type="time"] {
+    cursor: pointer;
+}
+
+.reservation-submit {
+    width: 100%;
+    min-height: 58px;
+    margin-top: 28px;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--burgundy);
+    color: var(--white);
+    border: 1px solid var(--burgundy);
+    font-family: var(--body-font);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.35s ease;
+}
+
+.reservation-submit span {
+    color: var(--orange);
+    font-size: 20px;
+}
+
+.reservation-submit:hover {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: var(--dark);
+    transform: translateY(-3px);
+}
+
+.reservation-submit:hover span {
+    color: var(--dark);
+}
+
+.form-message {
+    display: none;
+    margin-top: 18px;
+    padding: 14px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.form-message.success {
+    display: block;
+    background: rgba(38, 110, 65, 0.10);
+    color: #286e41;
+    border-left: 3px solid #286e41;
+}
+
+.form-message.error {
+    display: block;
+    background: rgba(160, 35, 35, 0.10);
+    color: #a02323;
+    border-left: 3px solid #a02323;
+}
+
+.reservation-note {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 18px;
+    line-height: 1.7;
+}
+
+
+/* CLOSING SECTION */
+
+.contact-closing {
+    position: relative;
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: url("hero.png") center / cover no-repeat;
+}
+
+.contact-closing-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(53, 29, 32, 0.88);
+}
+
+.contact-closing-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    padding: 90px 25px;
+}
+
+.contact-closing-content h2 {
+    color: var(--cream);
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 500;
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+.contact-closing-content h2 span {
+    display: block;
+    color: var(--orange);
+    font-style: italic;
+    font-weight: 300;
+}
+
+.contact-closing-content p {
+    max-width: 530px;
+    margin: 0 auto 35px;
+    color: rgba(245, 232, 213, 0.85);
+    font-size: 15px;
+    line-height: 2;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .reservation-container {
+        gap: 45px;
+        grid-template-columns: 0.85fr 1.15fr;
+    }
+
+    .reservation-image img {
+        height: 680px;
+    }
+
+    .contact-details-grid {
+        gap: 18px;
+    }
+
+    .contact-card {
+        padding: 35px 20px;
+    }
+}
+
+
+@media (max-width: 850px) {
+
+    .contact-hero {
+        min-height: 85vh;
+        background-position: 58% center;
+    }
+
+    .contact-hero-content {
+        padding: 150px 7% 120px;
+    }
+
+    .contact-hero-overlay {
+        background: rgba(53, 29, 32, 0.76);
+    }
+
+    .contact-details-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        margin: auto;
+    }
+
+    .contact-card {
+        min-height: auto;
+        padding: 35px 25px;
+    }
+
+    .reservation-container {
+        grid-template-columns: 1fr;
+        gap: 65px;
+    }
+
+    .reservation-image {
+        max-width: 650px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .reservation-image img {
+        height: 550px;
+    }
+
+    .reservation-form-area {
+        max-width: 750px;
+        width: 100%;
+        margin: auto;
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    .contact-hero {
+        min-height: 90vh;
+        background-position: 60% center;
+    }
+
+    .contact-hero-content {
+        padding: 140px 6% 115px;
+    }
+
+    .contact-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin-bottom: 25px;
+    }
+
+    .contact-hero-content h1 {
+        font-size: clamp(45px, 12vw, 62px);
+        letter-spacing: -1px;
+    }
+
+    .contact-hero-content p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .contact-hero-bottom {
+        left: 6%;
+        right: 6%;
+        bottom: 20px;
+    }
+
+    .contact-hero-bottom span,
+    .contact-hero-bottom a {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .contact-intro-text h2,
+    .contact-section-heading h2 {
+        font-size: 43px;
+    }
+
+    .contact-intro-text p {
+        font-size: 14px;
+    }
+
+    .contact-details {
+        padding: 75px 6%;
+    }
+
+    .contact-section-heading {
+        margin-bottom: 40px;
+    }
+
+    .reservation-section {
+        padding: 75px 6%;
+    }
+
+    .reservation-container {
+        gap: 55px;
+    }
+
+    .reservation-image img {
+        height: 400px;
+    }
+
+    .reservation-image-caption {
+        right: -5px;
+        bottom: -15px;
+        padding: 18px 25px;
+    }
+
+    .reservation-form-area h2 {
+        font-size: 43px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 13px;
+    }
+
+    .reservation-submit {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .contact-closing {
+        min-height: 470px;
+    }
+
+    .contact-closing-content {
+        padding: 75px 6%;
+    }
+
+    .contact-closing-content h2 {
+        font-size: 45px;
+    }
+
+    .contact-closing-content p {
+        font-size: 14px;
+    }
+}

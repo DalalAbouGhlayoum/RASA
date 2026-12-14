@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore RASA's authentic Sri Lankan menu, featuring signature creations, traditional dishes, seafood and desserts.">
+    <title>Our Menu | RASA Sri Lankan Cuisine</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+
+    <script src="script.js" defer></script>
+    <script src="menu.js" defer></script>
+</head>
+
+<body id="top">
+
+<header class="header" id="header">
+
+    <a href="index.html" class="logo">
+        <img src="logo no bg.png" alt="RASA Sri Lankan Cuisine">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="index.html#story" class="nav-link">OUR STORY</a>
+        <a href="menu.html" class="nav-link active">MENU</a>
+        <a href="specialities.html" class="nav-link">SPECIALTIES</a>
+        <a href="restaurant.html" class="nav-link">OUR RESTAURANT</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+    </nav>
+
+    <a href="booking.html" class="header-reserve">RESERVE</a>
+
+</header>
+
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="menu-hero">
+
+        <div class="menu-hero-overlay"></div>
+
+        <div class="menu-hero-content">
+
+            <span class="menu-eyebrow">
+                AUTHENTIC SRI LANKAN CUISINE · RASA
+            </span>
+
+            <h1>
+                A journey of
+                <span>flavour.</span>
+            </h1>
+
+            <p>
+                Discover the rich culinary heritage of Sri Lanka.
+                From traditional island favourites to exclusive
+                RASA creations, every dish celebrates flavour,
+                culture and the art of dining.
+            </p>
+
+            <a href="#menu-selection" class="menu-hero-link">
+                DISCOVER OUR MENU <span>↓</span>
+            </a>
+
+        </div>
+
+        <span class="menu-hero-side">
+            THE ART OF SRI LANKAN DINING
+        </span>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="menu-intro">
+
+        <span class="section-label">01 — A CULINARY EXPERIENCE</span>
+
+        <h2>
+            More than a meal.
+            <span>A tradition.</span>
+        </h2>
+
+        <p>
+            Sri Lankan cuisine is a celebration of colour,
+            aroma and unforgettable flavours. At RASA,
+            we bring together traditional recipes, fresh
+            ingredients and carefully selected spices
+            to create a dining experience worth remembering.
+        </p>
+
+        <div class="menu-intro-line">
+            <span></span>
+            MADE WITH PASSION AT RASA
+            <span></span>
+        </div>
+
+    </section>
+
+
+    <!-- MENU -->
+
+    <section class="menu-selection section-padding" id="menu-selection">
+
+        <div class="menu-section-heading">
+
+            <div>
+                <span class="section-label">02 — THE RASA COLLECTION</span>
+
+                <h2>
+                    Explore our
+                    <span>menu.</span>
+                </h2>
+            </div>
+
+            <p>
+                A carefully selected collection of Sri Lankan
+                specialities, authentic favourites, fresh seafood
+                and creations from our kitchen.
+            </p>
+
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="menu-filters" role="group" aria-label="Filter menu">
+
+            <button class="menu-filter active" data-filter="all" aria-pressed="true">
+                ALL DISHES
+            </button>
+
+            <button class="menu-filter" data-filter="signature" aria-pressed="false">
+                RASA SIGNATURES
+            </button>
+
+            <button class="menu-filter" data-filter="rice" aria-pressed="false">
+                RICE & CURRY
+            </button>
+
+            <button class="menu-filter" data-filter="traditional" aria-pressed="false">
+                TRADITIONAL FAVOURITES
+            </button>
+
+            <button class="menu-filter" data-filter="seafood" aria-pressed="false">
+                SEAFOOD
+            </button>
+
+            <button class="menu-filter" data-filter="dessert" aria-pressed="false">
+                DESSERTS
+            </button>
+
+            <button class="menu-filter" data-filter="drinks" aria-pressed="false">
+                ISLAND DRINKS
+            </button>
+
+        </div>
+
+
+        <!-- DISHES -->
+
+        <div class="menu-grid">
+
+
+            <!-- 01 -->
+
+            <article class="menu-card" data-category="signature rice">
+
+                <div class="menu-card-image">
+                    <img src="sigdish.png" alt="RASA signature rice and curry" loading="lazy">
+                    <span class="dish-tag">RASA SIGNATURE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>THE RASA COLLECTION</span><span>01</span></div>
+                    <h3>RASA Signature Rice & Curry</h3>
+                    <p>A generous island-inspired platter featuring fragrant Sri Lankan rice, rich curries, seasonal vegetables, traditional sambols and crispy papadum.</p>
+                    <span class="dish-description">A complete celebration of Sri Lankan flavours.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 02 -->
+
+            <article class="menu-card" data-category="signature seafood">
+
+                <div class="menu-card-image">
+                    <img src="special.png" alt="RASA special chef creation" loading="lazy">
+                    <span class="dish-tag">CHEF'S CREATION</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>THE RASA COLLECTION</span><span>02</span></div>
+                    <h3>RASA Special Creation</h3>
+                    <p>An exclusive creation from our kitchen, combining fresh ingredients, distinctive island spices and elegant presentation.</p>
+                    <span class="dish-description">Created specially for the RASA experience.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 03 -->
+
+            <article class="menu-card" data-category="traditional">
+
+                <div class="menu-card-image">
+                    <img src="kottu.png" alt="Sri Lankan chicken kottu roti" loading="lazy">
+                    <span class="dish-tag">ISLAND FAVOURITE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>STREET FOOD CLASSIC</span><span>03</span></div>
+                    <h3>Sri Lankan Kottu Roti</h3>
+                    <p>Chopped godamba roti stir-fried with vegetables, egg and aromatic spices. Available with chicken or vegetables.</p>
+                    <span class="dish-description">A beloved Sri Lankan street-food classic.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 04 -->
+
+            <article class="menu-card" data-category="traditional">
+
+                <div class="menu-card-image">
+                    <img src="egg-hoppers.jpg" alt="Sri Lankan egg hoppers" loading="lazy">
+                    <span class="dish-tag">TRADITIONAL FAVOURITE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>ISLAND CLASSIC</span><span>04</span></div>
+                    <h3>Egg Hoppers</h3>
+                    <p>Delicate bowl-shaped pancakes with crispy edges, a soft centre and a perfectly cooked egg, served with traditional sambols.</p>
+                    <span class="dish-description">A traditional island breakfast.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 05 -->
+
+            <article class="menu-card" data-category="traditional rice">
+
+                <div class="menu-card-image">
+                    <img src="string-hoppers.jpg" alt="Sri Lankan string hoppers" loading="lazy">
+                    <span class="dish-tag">HOMESTYLE CLASSIC</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>TRADITIONAL SELECTION</span><span>05</span></div>
+                    <h3>String Hoppers</h3>
+                    <p>Soft steamed rice-flour nests served with rich coconut milk curry and freshly prepared coconut sambol.</p>
+                    <span class="dish-description">A beloved Sri Lankan classic.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 06 -->
+
+            <article class="menu-card" data-category="rice">
+
+                <div class="menu-card-image">
+                    <img src="sri-lankan-rice-curry.jpg" alt="Traditional Sri Lankan rice and curry" loading="lazy">
+                    <span class="dish-tag">AUTHENTIC CLASSIC</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>RICE & CURRY</span><span>06</span></div>
+                    <h3>Traditional Rice & Curry</h3>
+                    <p>Steamed rice served with vegetable curries, seasonal accompaniments, papadum and traditional Sri Lankan sambol.</p>
+                    <span class="dish-description">Available with chicken or vegetable curry.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 07 -->
+
+            <article class="menu-card" data-category="rice traditional">
+
+                <div class="menu-card-image">
+                    <img src="lamprais.jpg" alt="Sri Lankan lamprais in banana leaf" loading="lazy">
+                    <span class="dish-tag">HERITAGE DISH</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>RICE SPECIALITY</span><span>07</span></div>
+                    <h3>Lamprais</h3>
+                    <p>Fragrant rice and savoury accompaniments wrapped in a banana leaf and baked to bring out their rich flavour.</p>
+                    <span class="dish-description">A distinctive taste of Sri Lankan heritage.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 08 -->
+
+            <article class="menu-card" data-category="seafood">
+
+                <div class="menu-card-image">
+                    <img src="sri-lankan-crab-curry.jpg" alt="Sri Lankan crab curry" loading="lazy">
+                    <span class="dish-tag">SEAFOOD SPECIALITY</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>FROM THE COAST</span><span>08</span></div>
+                    <h3>Sri Lankan Crab Curry</h3>
+                    <p>Fresh crab simmered in a rich and aromatic curry sauce with coconut and traditional island spices.</p>
+                    <span class="dish-description">A must-try for seafood lovers.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 09 -->
+
+            <article class="menu-card" data-category="seafood">
+
+                <div class="menu-card-image">
+                    <img src="jaffna-fish-curry.jpg" alt="Jaffna fish curry" loading="lazy">
+                    <span class="dish-tag">JAFFNA SPECIALITY</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>FROM THE NORTH</span><span>09</span></div>
+                    <h3>Jaffna Fish Curry</h3>
+                    <p>Fresh fish cooked in a distinctive blend of roasted spices and traditional northern Sri Lankan curry ingredients.</p>
+                    <span class="dish-description">Rich, warming and full of character.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 10 -->
+
+            <article class="menu-card" data-category="seafood traditional">
+
+                <div class="menu-card-image">
+                    <img src="isso-wade.jpg" alt="Sri Lankan isso wade" loading="lazy">
+                    <span class="dish-tag">STREET FOOD CLASSIC</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>ISLAND STREET FOOD</span><span>10</span></div>
+                    <h3>Isso Wade</h3>
+                    <p>Crispy lentil fritters topped with fresh prawns, seasoned with traditional spices and inspired by Sri Lankan street food.</p>
+                    <span class="dish-description">A delicious savoury island snack.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 11 -->
+
+            <article class="menu-card" data-category="dessert">
+
+                <div class="menu-card-image">
+                    <img src="wattalappam.jpg" alt="Sri Lankan wattalappam" loading="lazy">
+                    <span class="dish-tag">SWEET FINALE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>TRADITIONAL DESSERT</span><span>11</span></div>
+                    <h3>Wattalappam</h3>
+                    <p>A silky coconut custard prepared with jaggery, eggs and aromatic spices.</p>
+                    <span class="dish-description">The perfect ending to your RASA experience.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 12 -->
+
+            <article class="menu-card" data-category="traditional">
+
+                <div class="menu-card-image">
+                    <img src="pol-roti.jpg" alt="Sri Lankan coconut pol roti" loading="lazy">
+                    <span class="dish-tag">ISLAND BREAKFAST</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>TRADITIONAL SELECTION</span><span>12</span></div>
+                    <h3>Pol Roti & Lunu Miris</h3>
+                    <p>Fresh coconut flatbread, pan-cooked until golden and served with spicy onion and chilli sambol.</p>
+                    <span class="dish-description">A traditional homemade favourite.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 13 -->
+
+            <article class="menu-card" data-category="traditional rice">
+
+                <div class="menu-card-image">
+                    <img src="kiribath.jpg" alt="Sri Lankan kiribath milk rice" loading="lazy">
+                    <span class="dish-tag">HERITAGE FAVOURITE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>TRADITIONAL RICE</span><span>13</span></div>
+                    <h3>Kiribath – Milk Rice</h3>
+                    <p>Rice cooked in creamy coconut milk, traditionally shaped into pieces and served with spicy lunu miris.</p>
+                    <span class="dish-description">Simple, comforting and authentic.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 14 -->
+
+            <article class="menu-card" data-category="rice">
+
+                <div class="menu-card-image">
+                    <img src="chicken-curry.jpg" alt="Sri Lankan chicken curry" loading="lazy">
+                    <span class="dish-tag">HOUSE FAVOURITE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>ISLAND CURRIES</span><span>14</span></div>
+                    <h3>Ceylon Chicken Curry</h3>
+                    <p>Tender chicken simmered with coconut milk, curry leaves, garlic and a traditional blend of Sri Lankan spices.</p>
+                    <span class="dish-description">Rich, fragrant and satisfying.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 15 -->
+
+            <article class="menu-card" data-category="rice">
+
+                <div class="menu-card-image">
+                    <img src="black-pork-curry.jpg" alt="Sri Lankan black pork curry" loading="lazy">
+                    <span class="dish-tag">REGIONAL SPECIALITY</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>AUTHENTIC CEYLON</span><span>15</span></div>
+                    <h3>Black Pork Curry</h3>
+                    <p>Slow-cooked pork prepared with roasted spices, goraka and traditional Sri Lankan seasonings.</p>
+                    <span class="dish-description">A bold taste of island heritage.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 16 -->
+
+            <article class="menu-card" data-category="rice">
+
+                <div class="menu-card-image">
+                    <img src="polos-curry.jpg" alt="Sri Lankan young jackfruit curry" loading="lazy">
+                    <span class="dish-tag">VEGETARIAN SPECIALITY</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>PLANT-BASED CUISINE</span><span>16</span></div>
+                    <h3>Polos Curry</h3>
+                    <p>Young jackfruit slowly cooked with coconut milk, roasted spices and traditional seasonings.</p>
+                    <span class="dish-description">A beloved island vegetarian dish.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 17 -->
+
+            <article class="menu-card" data-category="rice">
+
+                <div class="menu-card-image">
+                    <img src="cashew-curry.jpg" alt="Sri Lankan cashew curry" loading="lazy">
+                    <span class="dish-tag">VEGETARIAN FAVOURITE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>ISLAND CURRIES</span><span>17</span></div>
+                    <h3>Kaju Maluwa – Cashew Curry</h3>
+                    <p>Tender cashew nuts simmered in creamy coconut gravy with mild spices, curry leaves and aromatic herbs.</p>
+                    <span class="dish-description">Creamy, delicate and flavourful.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 18 -->
+
+            <article class="menu-card" data-category="seafood">
+
+                <div class="menu-card-image">
+                    <img src="ambul-thiyal.jpg" alt="Sri Lankan fish ambul thiyal" loading="lazy">
+                    <span class="dish-tag">SOUTHERN SPECIALITY</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>COASTAL CUISINE</span><span>18</span></div>
+                    <h3>Fish Ambul Thiyal</h3>
+                    <p>A traditional sour fish speciality prepared with goraka, black pepper and carefully selected spices.</p>
+                    <span class="dish-description">A distinctive taste from southern Sri Lanka.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 19 -->
+
+            <article class="menu-card" data-category="seafood">
+
+                <div class="menu-card-image">
+                    <img src="devilled-prawns.jpg" alt="Sri Lankan devilled prawns" loading="lazy">
+                    <span class="dish-tag">SEAFOOD FAVOURITE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>FROM THE OCEAN</span><span>19</span></div>
+                    <h3>Devilled Prawns</h3>
+                    <p>Juicy prawns stir-fried with colourful peppers, onions, chilli and a rich sweet-and-spicy Sri Lankan sauce.</p>
+                    <span class="dish-description">A delicious spicy seafood creation.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 20 -->
+
+            <article class="menu-card" data-category="seafood">
+
+                <div class="menu-card-image">
+                    <img src="hot-butter-cuttlefish.jpg" alt="Hot butter cuttlefish" loading="lazy">
+                    <span class="dish-tag">CHEF'S FAVOURITE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>SEAFOOD COLLECTION</span><span>20</span></div>
+                    <h3>Hot Butter Cuttlefish</h3>
+                    <p>Crispy cuttlefish tossed in buttery chilli seasoning with aromatic herbs and spices.</p>
+                    <span class="dish-description">Crispy, buttery and irresistible.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 21 -->
+
+            <article class="menu-card" data-category="traditional">
+
+                <div class="menu-card-image">
+                    <img src="short-eats.jpg" alt="Sri Lankan short eats platter" loading="lazy">
+                    <span class="dish-tag">ISLAND STREET FOOD</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>STARTERS & BITES</span><span>21</span></div>
+                    <h3>Sri Lankan Short Eats</h3>
+                    <p>A sharing platter of golden fish rolls, vegetable cutlets, savoury patties and crispy samosas.</p>
+                    <span class="dish-description">Perfect for sharing.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 22 -->
+
+            <article class="menu-card" data-category="traditional">
+
+                <div class="menu-card-image">
+                    <img src="fish-rolls.jpg" alt="Sri Lankan crispy fish rolls" loading="lazy">
+                    <span class="dish-tag">TRADITIONAL SNACK</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>STARTERS & BITES</span><span>22</span></div>
+                    <h3>Golden Fish Rolls</h3>
+                    <p>Golden crepes filled with seasoned fish, potatoes and spices, coated in breadcrumbs and fried until crispy.</p>
+                    <span class="dish-description">A classic Sri Lankan short eat.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 23 -->
+
+            <article class="menu-card" data-category="traditional">
+
+                <div class="menu-card-image">
+                    <img src="vegetable-roti.jpg" alt="Sri Lankan vegetable roti" loading="lazy">
+                    <span class="dish-tag">ISLAND CLASSIC</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>TRADITIONAL BITES</span><span>23</span></div>
+                    <h3>Vegetable Roti</h3>
+                    <p>Soft flatbread filled with a savoury mixture of vegetables, potatoes and aromatic Sri Lankan spices.</p>
+                    <span class="dish-description">A warm and comforting snack.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 24 -->
+
+            <article class="menu-card" data-category="dessert">
+
+                <div class="menu-card-image">
+                    <img src="curd-treacle.jpg" alt="Sri Lankan buffalo curd with treacle" loading="lazy">
+                    <span class="dish-tag">TRADITIONAL DESSERT</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>SWEET COLLECTION</span><span>24</span></div>
+                    <h3>Curd & Kithul Treacle</h3>
+                    <p>Thick and creamy buffalo curd drizzled with natural kithul palm treacle for a balanced sweetness.</p>
+                    <span class="dish-description">A traditional island dessert.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 25 -->
+
+            <article class="menu-card" data-category="dessert">
+
+                <div class="menu-card-image">
+                    <img src="kokis.jpg" alt="Traditional Sri Lankan kokis" loading="lazy">
+                    <span class="dish-tag">FESTIVE FAVOURITE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>CEYLON SWEETS</span><span>25</span></div>
+                    <h3>Kokis</h3>
+                    <p>Delicate, golden and crispy traditional Sri Lankan rice-flour treats, beautifully shaped and fried until crunchy.</p>
+                    <span class="dish-description">A beloved festive speciality.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 26 -->
+
+            <article class="menu-card" data-category="dessert">
+
+                <div class="menu-card-image">
+                    <img src="kavum.jpg" alt="Traditional Sri Lankan kavum" loading="lazy">
+                    <span class="dish-tag">HERITAGE SWEET</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>CEYLON SWEETS</span><span>26</span></div>
+                    <h3>Kavum – Oil Cakes</h3>
+                    <p>Traditional sweet cakes made with rice flour and kithul treacle, shaped and fried to a golden finish.</p>
+                    <span class="dish-description">A taste of Sri Lankan celebrations.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 27 -->
+
+            <article class="menu-card" data-category="dessert">
+
+                <div class="menu-card-image">
+                    <img src="bibikkan.jpg" alt="Sri Lankan coconut bibikkan cake" loading="lazy">
+                    <span class="dish-tag">SWEET FINALE</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>CEYLON DESSERTS</span><span>27</span></div>
+                    <h3>Bibikkan</h3>
+                    <p>A rich coconut cake prepared with jaggery, grated coconut and fragrant spices.</p>
+                    <span class="dish-description">A beautifully rich island treat.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 28 -->
+
+            <article class="menu-card" data-category="drinks">
+
+                <div class="menu-card-image">
+                    <img src="wood-apple-juice.jpg" alt="Fresh Sri Lankan wood apple juice" loading="lazy">
+                    <span class="dish-tag">ISLAND REFRESHMENT</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>FRESH DRINKS</span><span>28</span></div>
+                    <h3>Wood Apple Juice</h3>
+                    <p>A refreshing traditional drink made with ripe wood apple, blended into a distinctive sweet and tangy beverage.</p>
+                    <span class="dish-description">A tropical island classic.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 29 -->
+
+            <article class="menu-card" data-category="drinks">
+
+                <div class="menu-card-image">
+                    <img src="king-coconut.jpg" alt="Fresh king coconut water" loading="lazy">
+                    <span class="dish-tag">NATURAL REFRESHMENT</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>FRESH DRINKS</span><span>29</span></div>
+                    <h3>King Coconut Water</h3>
+                    <p>Fresh and naturally refreshing king coconut water, served chilled for a taste of the tropical island.</p>
+                    <span class="dish-description">Fresh, simple and refreshing.</span>
+                </div>
+
+            </article>
+
+
+            <!-- 30 -->
+
+            <article class="menu-card" data-category="drinks">
+
+                <div class="menu-card-image">
+                    <img src="faluda.jpg" alt="Sri Lankan faluda drink" loading="lazy">
+                    <span class="dish-tag">SWEET REFRESHMENT</span>
+                </div>
+
+                <div class="menu-card-content">
+                    <div class="dish-meta"><span>CLASSIC DRINKS</span><span>30</span></div>
+                    <h3>Sri Lankan Faluda</h3>
+                    <p>A colourful chilled drink combining milk, rose syrup, basil seeds and delicate vermicelli.</p>
+                    <span class="dish-description">A sweet and refreshing favourite.</span>
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <div class="menu-note">
+            <span>MADE WITH PASSION AT RASA</span>
+            <p>
+                Please inform our team of any allergies or dietary
+                requirements before ordering. Some dishes may contain
+                common allergens.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- RESERVATION SECTION -->
+
+    <section class="menu-quote">
+
+        <div class="menu-quote-overlay"></div>
+
+        <div class="menu-quote-content">
+
+            <span class="section-label">03 — THE RASA EXPERIENCE</span>
+
+            <h2>
+                Gather around.
+                <span>Experience the flavour.</span>
+            </h2>
+
+            <p>
+                Great food brings people together.
+                Discover the warmth of Sri Lankan hospitality
+                and create unforgettable memories around our table.
+            </p>
+
+            <a href="booking.html" class="btn btn-primary">
+                RESERVE YOUR TABLE
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+
+            <img src="logo no bg.png" alt="RASA Sri Lankan Cuisine">
+
+            <p>
+                Authentic Sri Lankan cuisine.
+                Modern dining. Unforgettable experiences.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>EXPLORE</h3>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="specialities.html">Specialties</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>EXPERIENCE</h3>
+
+            <a href="restaurant.html">Our Restaurant</a>
+            <a href="booking.html">Reservations</a>
+            <a href="order.html">Order Online</a>
+            <a href="delivery.html">Delivery & Offers</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>CONNECT</h3>
+
+            <a href="contact.html">Contact Us</a>
+            <a href="team.html">Meet Our Team</a>
+            <a href="reviews.html">Reviews</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © <span id="year"></span>
+            RASA SRI LANKAN CUISINE. ALL RIGHTS RESERVED.
+        </p>
+
+        <a href="#top">BACK TO TOP ↑</a>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

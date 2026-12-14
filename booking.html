@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reserve a Table | RASA</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Shared Website CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Booking Page CSS -->
+    <link rel="stylesheet" href="booking.css">
+
+    <!-- JavaScript -->
+    <script src="booking.js" defer></script>
+</head>
+
+<body id="top">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header" id="header">
+
+        <a href="index.html" class="logo">
+            <img src="logo no bg.png" alt="RASA Sri Lankan Cuisine">
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="navbar">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="index.html" class="nav-link">HOME</a>
+
+            <a href="about.html" class="nav-link">OUR STORY</a>
+
+            <a href="menu.html" class="nav-link">MENU</a>
+
+            <a href="specialities.html" class="nav-link">SPECIALTIES</a>
+
+            <a href="restaurant.html" class="nav-link">OUR RESTAURANT</a>
+
+            <a href="contact.html" class="nav-link">CONTACT</a>
+
+        </nav>
+
+        <a href="booking.html"
+           class="header-reserve"
+           aria-current="page">
+            RESERVE
+        </a>
+
+    </header>
+
+
+    <!-- ================= BOOKING HERO ================= -->
+
+    <section class="booking-hero">
+
+        <div class="booking-overlay"></div>
+
+        <div class="booking-hero-content">
+
+            <span class="editorial-label">
+                YOUR RASA EXPERIENCE
+            </span>
+
+            <h1>
+                A table
+                <span>is waiting for you.</span>
+            </h1>
+
+            <p>
+                Make your next moment special.
+                Reserve your table and let us take care of the details.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= BOOKING SECTION ================= -->
+
+    <section class="booking-section">
+
+        <!-- IMAGE -->
+
+        <div class="booking-image">
+
+            <img src="tryreserved.png"
+                 alt="Elegant RASA dining experience">
+
+            <div class="booking-image-caption">
+
+                <span>THE ART OF DINING</span>
+
+                <h2>
+                    More than a meal.
+                    <span>A memory.</span>
+                </h2>
+
+                <p>
+                    Beautiful surroundings, thoughtful details,
+                    and unforgettable flavors.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- RESERVATION FORM -->
+
+        <div class="booking-content">
+
+            <span class="editorial-label">
+                BOOK YOUR EXPERIENCE
+            </span>
+
+            <h2>
+                Reserve your
+                <span>table.</span>
+            </h2>
+
+            <p class="booking-description">
+                Complete the details below to request your reservation.
+                We look forward to welcoming you.
+            </p>
+
+
+            <form id="bookingForm">
+
+                <!-- NAME AND PHONE -->
+
+                <div class="booking-row">
+
+                    <div class="booking-field">
+
+                        <label for="name">Full Name *</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="booking-field">
+
+                        <label for="phone">Phone Number *</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="+961 ..."
+                            autocomplete="tel"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="booking-field">
+
+                    <label for="email">Email Address *</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Your email address"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- DATE AND TIME -->
+
+                <div class="booking-row">
+
+                    <div class="booking-field">
+
+                        <label for="date">Reservation Date *</label>
+
+                        <input
+                            type="date"
+                            id="date"
+                            name="date"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="booking-field">
+
+                        <label for="time">Reservation Time *</label>
+
+                        <input
+                            type="time"
+                            id="time"
+                            name="time"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- GUESTS AND OCCASION -->
+
+                <div class="booking-row">
+
+                    <div class="booking-field">
+
+                        <label for="guests">Number of Guests *</label>
+
+                        <select id="guests" name="guests" required>
+
+                            <option value="">Select guests</option>
+
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7">7 Guests</option>
+                            <option value="8">8 Guests</option>
+                            <option value="9">9 Guests</option>
+                            <option value="10">10 Guests</option>
+                            <option value="11">11 Guests</option>
+                            <option value="12">12 Guests</option>
+                            <option value="13">13+ Guests</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="booking-field">
+
+                        <label for="occasion">Occasion</label>
+
+                        <select id="occasion" name="occasion">
+
+                            <option value="">Select occasion</option>
+                            <option>Birthday</option>
+                            <option>Anniversary</option>
+                            <option>Business Dinner</option>
+                            <option>Family Gathering</option>
+                            <option>Special Occasion</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SPECIAL REQUESTS -->
+
+                <div class="booking-field">
+
+                    <label for="requests">Special Requests</label>
+
+                    <textarea
+                        id="requests"
+                        name="requests"
+                        placeholder="Tell us about any special requests...">
+                    </textarea>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button type="submit" class="booking-submit">
+
+                    SUBMIT RESERVATION REQUEST
+
+                    <span>→</span>
+
+                </button>
+
+
+                <!-- FORM MESSAGE -->
+
+                <p id="bookingMessage"
+                   role="status"
+                   aria-live="polite">
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CLOSING SECTION ================= -->
+
+    <section class="booking-closing">
+
+        <div class="booking-closing-overlay"></div>
+
+        <div class="booking-closing-content">
+
+            <span class="editorial-label">
+                WE LOOK FORWARD TO WELCOMING YOU
+            </span>
+
+            <h2>
+                Your experience
+                <span>begins at RASA.</span>
+            </h2>
+
+            <a href="contact.html" class="editorial-link">
+                CONTACT US <span>→</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <img src="logo no bg.png"
+                     alt="RASA Sri Lankan Cuisine">
+
+                <p>
+                    Authentic Sri Lankan cuisine.
+                    Modern dining. Unforgettable experiences.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>EXPLORE</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="specialities.html">Specialties</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>EXPERIENCE</h3>
+
+                <a href="restaurant.html">Our Restaurant</a>
+                <a href="booking.html">Reservations</a>
+                <a href="order.html">Order Online</a>
+                <a href="delivery.html">Delivery &amp; Offers</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>CONNECT</h3>
+
+                <a href="contact.html">Contact Us</a>
+                <a href="team.html">Meet Our Team</a>
+                <a href="reviews.html">Reviews</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="year"></span>
+                RASA SRI LANKAN CUISINE.
+                ALL RIGHTS RESERVED.
+            </p>
+
+            <a href="#top">BACK TO TOP ↑</a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
