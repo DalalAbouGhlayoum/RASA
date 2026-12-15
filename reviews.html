@@ -1,0 +1,708 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Discover what our guests say about their dining experience at RASA.">
+
+    <title>RASA | Guest Reviews</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reviews.css">
+
+    <script src="script.js" defer></script>
+    <script src="reviews.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header" id="header">
+
+        <a href="index.html" class="logo">
+            <img src="logo no bg.png" alt="RASA Sri Lankan Cuisine">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="index.html" class="nav-link">HOME</a>
+
+            <a href="about.html" class="nav-link">OUR STORY</a>
+
+            <a href="menu.html" class="nav-link">MENU</a>
+
+            <a href="specialities.html" class="nav-link">SPECIALTIES</a>
+
+            <a href="restaurant.html" class="nav-link">OUR RESTAURANT</a>
+
+            <a href="contact.html" class="nav-link">CONTACT</a>
+
+        </nav>
+
+        <a href="booking.html" class="header-reserve">RESERVE</a>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="reviews-hero">
+
+            <div class="reviews-hero-overlay"></div>
+
+            <div class="reviews-hero-content">
+
+                <span class="hero-label">
+                    THE RASA EXPERIENCE · GUEST STORIES
+                </span>
+
+                <h1>
+                    Stories shared.
+                    <span>Moments remembered.</span>
+                </h1>
+
+                <p>
+                    Every table has a story. Discover the moments,
+                    flavours and memories our guests have shared
+                    at RASA.
+                </p>
+
+                <a href="#guest-stories" class="btn btn-primary">
+                    READ OUR REVIEWS
+                </a>
+
+            </div>
+
+            <div class="hero-bottom">
+
+                <span>AN EXPERIENCE BEYOND THE ORDINARY</span>
+
+                <a href="#guest-stories" class="scroll-link">
+                    SCROLL TO DISCOVER <span>↓</span>
+                </a>
+
+            </div>
+
+            <div class="hero-number">
+                RASA · 06
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="reviews-intro">
+
+            <div class="reviews-intro-title">
+
+                <span class="section-label">
+                    01 — THE RASA EXPERIENCE
+                </span>
+
+                <h2>
+                    More than a meal.
+                    <span>A memory worth sharing.</span>
+                </h2>
+
+            </div>
+
+            <div class="reviews-intro-text">
+
+                <p>
+                    At RASA, we believe that an exceptional dining
+                    experience goes beyond the food. It is about
+                    warm hospitality, meaningful moments and
+                    unforgettable flavours.
+                </p>
+
+                <p>
+                    Every guest is part of our story, and every
+                    experience inspires us to do better.
+                    Thank you for being part of our table.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RATING SECTION -->
+
+        <section class="reviews-summary">
+
+            <div class="summary-text">
+
+                <span class="section-label">
+                    A NOTE FROM OUR GUESTS
+                </span>
+
+                <h2>
+                    Hospitality,
+                    <span>with heart.</span>
+                </h2>
+
+                <p>
+                    Thoughtful food, warm service and moments
+                    made to be shared.
+                </p>
+
+            </div>
+
+            <div class="rating-panel">
+
+                <div class="rating-number">
+                    4.9<span>/5</span>
+                </div>
+
+                <div class="rating-stars">
+                    ★★★★★
+                </div>
+
+                <p>GUEST EXPERIENCE</p>
+
+                <div class="rating-divider"></div>
+
+                <div class="rating-details">
+
+                    <div>
+                        <span>Food</span>
+                        <span class="gold-stars">★★★★★</span>
+                    </div>
+
+                    <div>
+                        <span>Service</span>
+                        <span class="gold-stars">★★★★★</span>
+                    </div>
+
+                    <div>
+                        <span>Atmosphere</span>
+                        <span class="gold-stars">★★★★★</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GUEST REVIEWS -->
+
+        <section class="guest-stories" id="guest-stories">
+
+            <div class="stories-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        02 — GUEST STORIES
+                    </span>
+
+                    <h2>
+                        Words from
+                        <span>our table.</span>
+                    </h2>
+
+                </div>
+
+                <div class="review-filter">
+
+                    <label for="reviewFilter">FILTER REVIEWS</label>
+
+                    <select id="reviewFilter">
+
+                        <option value="all">All reviews</option>
+
+                        <option value="5">5 stars</option>
+
+                        <option value="4">4 stars</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="review-grid" id="reviewGrid">
+
+
+                <!-- REVIEW 1 -->
+
+                <article class="review-card" data-rating="5">
+
+                    <div class="review-card-top">
+
+                        <span class="quote-mark">“</span>
+
+                        <span class="review-stars">★★★★★</span>
+
+                    </div>
+
+                    <p class="review-quote">
+                        A beautiful experience from beginning
+                        to end. The flavours were rich, the
+                        presentation was lovely and the team
+                        made us feel genuinely welcome.
+                    </p>
+
+                    <div class="review-author">
+
+                        <div class="author-avatar">S</div>
+
+                        <div>
+                            <h3>Sarah M.</h3>
+                            <span>Family dinner</span>
+                        </div>
+
+                        <span class="review-number">01</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- REVIEW 2 -->
+
+                <article class="review-card featured-review"
+                    data-rating="5">
+
+                    <div class="review-card-top">
+
+                        <span class="quote-mark">“</span>
+
+                        <span class="review-stars">★★★★★</span>
+
+                    </div>
+
+                    <p class="review-quote">
+                        The perfect place to slow down and
+                        enjoy a meal together. Every dish
+                        had its own character, and the
+                        atmosphere made the evening special.
+                    </p>
+
+                    <div class="review-author">
+
+                        <div class="author-avatar">A</div>
+
+                        <div>
+                            <h3>Adam R.</h3>
+                            <span>Dinner with friends</span>
+                        </div>
+
+                        <span class="review-number">02</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- REVIEW 3 -->
+
+                <article class="review-card" data-rating="5">
+
+                    <div class="review-card-top">
+
+                        <span class="quote-mark">“</span>
+
+                        <span class="review-stars">★★★★★</span>
+
+                    </div>
+
+                    <p class="review-quote">
+                        Wonderful hospitality and such a
+                        welcoming space. We loved discovering
+                        Sri Lankan flavours and will definitely
+                        be coming back.
+                    </p>
+
+                    <div class="review-author">
+
+                        <div class="author-avatar">L</div>
+
+                        <div>
+                            <h3>Lina K.</h3>
+                            <span>First visit</span>
+                        </div>
+
+                        <span class="review-number">03</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- REVIEW 4 -->
+
+                <article class="review-card" data-rating="4">
+
+                    <div class="review-card-top">
+
+                        <span class="quote-mark">“</span>
+
+                        <span class="review-stars">★★★★☆</span>
+
+                    </div>
+
+                    <p class="review-quote">
+                        A lovely evening with delicious food
+                        and attentive service. The menu has
+                        so many interesting flavours to explore.
+                    </p>
+
+                    <div class="review-author">
+
+                        <div class="author-avatar">M</div>
+
+                        <div>
+                            <h3>Michael T.</h3>
+                            <span>Casual dining</span>
+                        </div>
+
+                        <span class="review-number">04</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- REVIEW 5 -->
+
+                <article class="review-card" data-rating="5">
+
+                    <div class="review-card-top">
+
+                        <span class="quote-mark">“</span>
+
+                        <span class="review-stars">★★★★★</span>
+
+                    </div>
+
+                    <p class="review-quote">
+                        We came for a celebration and left
+                        with a new favourite place. Beautiful
+                        details, comforting food and a team
+                        that truly cares.
+                    </p>
+
+                    <div class="review-author">
+
+                        <div class="author-avatar">N</div>
+
+                        <div>
+                            <h3>Nour H.</h3>
+                            <span>Special occasion</span>
+                        </div>
+
+                        <span class="review-number">05</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- REVIEW 6 -->
+
+                <article class="review-card" data-rating="5">
+
+                    <div class="review-card-top">
+
+                        <span class="quote-mark">“</span>
+
+                        <span class="review-stars">★★★★★</span>
+
+                    </div>
+
+                    <p class="review-quote">
+                        A memorable dining experience.
+                        The atmosphere is elegant without
+                        feeling formal, and every moment
+                        felt thoughtfully considered.
+                    </p>
+
+                    <div class="review-author">
+
+                        <div class="author-avatar">J</div>
+
+                        <div>
+                            <h3>James D.</h3>
+                            <span>Weekend visit</span>
+                        </div>
+
+                        <span class="review-number">06</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="no-reviews" id="noReviews" hidden>
+                No reviews match this selection.
+            </p>
+
+        </section>
+
+
+        <!-- SHARE YOUR EXPERIENCE -->
+
+        <section class="share-review">
+
+            <div class="share-review-text">
+
+                <span class="section-label">
+                    03 — YOUR STORY
+                </span>
+
+                <h2>
+                    Have a RASA moment
+                    <span>to share?</span>
+                </h2>
+
+                <p>
+                    Your experience matters to us.
+                    Leave a note for our team and tell us
+                    what made your visit memorable.
+                </p>
+
+            </div>
+
+
+            <form class="review-form" id="reviewForm">
+
+                <div class="form-row">
+
+                    <div class="form-field">
+
+                        <label for="guestName">YOUR NAME</label>
+
+                        <input
+                            type="text"
+                            id="guestName"
+                            name="guestName"
+                            placeholder="Enter your name"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="guestVisit">YOUR VISIT</label>
+
+                        <select id="guestVisit"
+                            name="guestVisit" required>
+
+                            <option value="">Select an occasion</option>
+
+                            <option>Family dinner</option>
+
+                            <option>Dinner with friends</option>
+
+                            <option>Special occasion</option>
+
+                            <option>Casual dining</option>
+
+                            <option>First visit</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-field">
+
+                    <label>YOUR RATING</label>
+
+                    <div class="star-picker">
+
+                        <input type="radio" id="star5"
+                            name="rating" value="5" required>
+                        <label for="star5">★</label>
+
+                        <input type="radio" id="star4"
+                            name="rating" value="4">
+                        <label for="star4">★</label>
+
+                        <input type="radio" id="star3"
+                            name="rating" value="3">
+                        <label for="star3">★</label>
+
+                        <input type="radio" id="star2"
+                            name="rating" value="2">
+                        <label for="star2">★</label>
+
+                        <input type="radio" id="star1"
+                            name="rating" value="1">
+                        <label for="star1">★</label>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-field">
+
+                    <label for="guestMessage">YOUR MESSAGE</label>
+
+                    <textarea
+                        id="guestMessage"
+                        name="guestMessage"
+                        rows="5"
+                        placeholder="Tell us about your experience..."
+                        required></textarea>
+
+                </div>
+
+
+                <button type="submit" class="review-submit">
+
+                    SEND YOUR REVIEW <span>↗</span>
+
+                </button>
+
+                <p class="form-note">
+                    Thank you for sharing your experience with RASA.
+                </p>
+
+                <p class="form-success" id="formSuccess" hidden>
+                    Thank you! Your review has been received.
+                </p>
+
+            </form>
+
+        </section>
+
+
+        <!-- FINAL RESERVATION SECTION -->
+
+        <section class="reviews-closing">
+
+            <div class="reviews-closing-overlay"></div>
+
+            <div class="reviews-closing-content">
+
+                <span class="section-label">
+                    WE LOOK FORWARD TO WELCOMING YOU
+                </span>
+
+                <h2>
+                    Your next story
+                    <span>starts at RASA.</span>
+                </h2>
+
+                <p>
+                    Join us around the table for good food
+                    and even better company.
+                </p>
+
+                <a href="booking.html" class="btn btn-primary">
+                    RESERVE YOUR TABLE
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <img src="logo no bg.png" alt="RASA Logo">
+
+                <p>
+                    Authentic Sri Lankan cuisine.
+                    Modern dining. Unforgettable experiences.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>EXPLORE</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">Our Story</a>
+
+                <a href="menu.html">Menu</a>
+
+                <a href="specialities.html">Specialties</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>EXPERIENCE</h3>
+
+                <a href="restaurant.html">Our Restaurant</a>
+
+                <a href="booking.html">Reservations</a>
+
+                <a href="order.html">Order Online</a>
+
+                <a href="delivery.html">Delivery & Offers</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>CONNECT</h3>
+
+                <a href="contact.html">Contact Us</a>
+                <a href="reviews.html">Reviews</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="year"></span>
+                RASA SRI LANKAN CUISINE.
+                ALL RIGHTS RESERVED.
+            </p>
+
+            <a href="#top">BACK TO TOP ↑</a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
